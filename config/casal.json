@@ -1,0 +1,31 @@
+{
+  "nomeAgente": "Cupido",
+  "nomeMarido": "Marido 01",
+  "nomeEsposa": "Esposa 01",
+  "cidade": "Cidade Exemplo",
+  "estado": "UF",
+
+  "sobreEla": {
+    "gosta": ["sorvete", "passeios ao ar livre", "bilhetes escritos à mão", "fotos do casal", "se sentir lembrada no dia a dia"],
+    "naoGosta": ["surpresas em público"],
+    "floresFavoritas": "girassol",
+    "comidasFavoritas": ["lasanha", "pão de queijo", "bolo de cenoura"],
+    "restricoesAlimentares": [],
+    "generosFilmesSeries": ["suspense", "investigação", "comédia romântica"],
+    "jaAssistimos": [],
+    "streamings": ["Netflix", "Prime Video"],
+    "linguagemDoAmor": "tempo de qualidade e gestos que mostram atenção aos detalhes",
+    "redeSocial": "Instagram"
+  },
+
+  "observacoes": "Perfil fictício de exemplo. Descreva aqui a rotina e o momento do casal (horários, orçamento, filhos...).",
+
+  "agenda": [
+    { "dia": "segunda", "hora": "12:00" },
+    { "dia": "quarta", "hora": "12:00" },
+    { "dia": "sexta", "hora": "17:00" }
+  ],
+
+  "horarioPermitido": { "inicio": 8, "fim": 22 },
+  "janelaAtrasoHoras": 48
+}
